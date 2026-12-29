@@ -164,3 +164,10 @@ h1 span { display: block; margin-top: 12px; color: var(--muted); font-family: "I
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.all-publications li div {line-height:1.85; overflow-wrap:anywhere}
+.all-publications li a,.gh-paper {color:var(--blue);white-space:nowrap;font-weight:600}
+.all-publications li a:hover,.gh-paper:hover {text-decoration:underline}
+.all-publications summary::after {content:"+";font-size:21px;color:var(--blue)}
+.all-publications[open] summary::after {content:"−"}
+.all-publications summary svg {display:none}
